@@ -1,0 +1,27 @@
+#navbar::before{
+    background-color: transparent;
+}
+#home p{
+    font-size: 10px;
+}
+#home{
+    padding: 15px;
+}
+#home h1{
+    font-size: 15px;
+}
+
+#services {
+    flex-direction: column;
+
+}
+.client-item img{
+    margin: 1px;
+    padding: 0px;
+font-size: 1px;
+}
+
+#client-section {
+    overflow: hidden;
+}
+

@@ -1,0 +1,243 @@
+* {
+
+    margin: 0px;
+    padding: 0px;
+}
+/* body{
+    height: 2088.8px;
+    width: 1099.2px;
+}
+html{
+    height: 2088.8px;
+    width: 1099.2px;
+} */
+ body{
+    zoom: 80%;
+ }
+
+#navbar::before {
+    content: "";
+    background-color: rgb(255, 255, 255);
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    height: 100px;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.9;
+}
+
+img {
+    height: 100px;
+    padding: 20px;
+    border-radius: 100px;
+}
+
+#navbar {
+    width: 100%;
+    position: absolute;
+    display: flex;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+li a {
+    color: black;
+    margin: 15px;
+    text-decoration: none;
+    padding: 2px;
+}
+
+a:hover {
+    background-color: white;
+    border-radius: 30px;
+    color: grey;
+}
+/* home */
+#home {
+    height: 714px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 3px 200px;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    background-image: url(/a/bg/pexels-karolina-grabowska-4199098.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: center;
+    background-size: cover;
+    height: 66%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.9;
+}
+
+#home p {
+    text-align: center;
+    font-size: 1.3rem;
+    color: black;
+}
+
+.primary {
+    color: black;
+    font-size: 2.4rem;
+    padding: 5px;
+}
+
+.secondary {
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    font-size: 2.5rem;
+}
+
+.third {
+    font-size: 2em;
+
+}
+
+.btn {
+    color: black;
+    margin: 10px;
+    font-size: 1rem;
+    padding: 8px;
+    border-radius: 7px;
+    background-color: transparent;
+    border: 2px solid black;
+}
+
+/* For Services */
+#services {
+    display: flex;
+}
+
+#services img {
+    height: 160px;
+    margin: auto;
+    display: block;
+}
+
+.third {
+    font-size: 2rem;
+}
+
+.box {
+    border: 2px solid brown;
+    text-align: center;
+    margin: 45px;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.box .third {
+    font-size: 1.8rem;
+}
+
+.box .third-p {
+    font-size: 1.5rem;
+}
+
+/* Client section */
+#client-section {
+    height: 185px;
+}
+
+#client-section::before {
+    content: "";
+    background-image: url(/a/bg/pexels-goumbik-349610.jpg);
+    background-position: center;
+    justify-content: center;
+    background-size: cover;
+    position: absolute;
+    height: 22%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.6;
+}
+
+.client-header {
+    font-size: 2.7rem;
+    text-align: center;
+    margin: 20px;
+}
+
+#clients {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.client-item img {
+    margin: 20px;
+}
+
+/* contact us form */
+.contact-header {
+    font-size: 2.7rem;
+    text-align: center;
+    padding: 10px;
+    margin: 5px;
+}
+
+#contact {
+    height: 460px;
+}
+
+#contact::before {
+    content: "";
+    background-image: url(/a/bg/pexels-pixabay-207456.jpg);
+    position: absolute;
+    height: 490px;
+    width: 100%;
+    background-position: center;
+    justify-content: center;
+    background-size: cover;
+    z-index: -1;
+    opacity: 0.6;
+}
+.form input,textarea{
+    width: 100%;border-radius: 10px;
+    padding: 4px;border: 2px solid black;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center\;
+}
+.form label{
+    font-size: 1.1rem;
+}
+.form form{
+    width: 30%;
+}
+.submit{
+    border-radius: 5px;
+    /* background-color: aliceblue; */
+    color: black;
+    padding: 4px;width: 100px;
+    margin: 10px;
+}
+
+
+
+
+
+
+
+/* for footer  */
+footer{text-align: center;
+    background-color: black;
+    color: white;
+    padding: 9px 20px;
+}
