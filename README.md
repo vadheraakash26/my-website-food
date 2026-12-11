@@ -74,9 +74,10 @@ This project was created to practice frontend web development and improve my und
 
 Aakash Vadher
 
-- GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
-- Repository: "My Website Food" (https://github.com/vadheraakash26/my-website-food)
+🤝 Connect With Me
 
+- 🐙 GitHub: "@vadheraakash26" (https://github.com/vadheraakash26)
+- 💼 LinkedIn: "Aakash Vadher" (https://www.linkedin.com/in/aakash-vadher-a68630379/)
 ---
 
 
